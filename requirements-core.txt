@@ -1,0 +1,8 @@
+# Core dependencies (rules, TF-IDF, BiLSTM, statistics, MCDM, figures). Tested with Python 3.12.
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0
+torch==2.15.0

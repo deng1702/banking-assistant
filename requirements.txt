@@ -1,0 +1,11 @@
+# Full environment (Python 3.12). Install with:  pip install -r requirements.txt
+# Tip: for a much smaller download install CPU-only PyTorch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+-r requirements-core.txt
+spacy==3.8.18
+thinc==8.3.14
+curated-transformers==0.1.1
+curated-tokenizers==0.0.10
+spacy-curated-transformers==0.2.2
+# RoBERTa pipeline: it is NOT on PyPI, it is installed from the GitHub release wheel (direct URL):
+en_core_web_trf @ https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl
